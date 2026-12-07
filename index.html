@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Boarding House Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h2>🏠 Boarding House Hub</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#about">About</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Find Your Perfect Boarding House</h1>
+
+            <p>
+                Affordable, safe, and comfortable rooms
+                for students and workers.
+            </p>
+
+            <a href="#rooms" class="btn">Explore Rooms</a>
+        </div>
+
+    </section>
+
+    <!-- ROOMS SECTION -->
+    <section class="rooms" id="rooms">
+
+        <h2>Available Rooms</h2>
+
+        <p>Choose the best room for your needs.</p>
+
+        <div class="room-container">
+
+            <!-- SINGLE ROOM -->
+            <div class="room-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600"
+                    alt="Single Room">
+
+                <h3>Single Room</h3>
+
+                <p>Comfortable room for one person.</p>
+
+                <h4>₱2,500 / Month</h4>
+
+                <button onclick="bookRoom('Single Room')">
+                    Inquire Now
+                </button>
+
+            </div>
+
+            <!-- DOUBLE ROOM -->
+            <div class="room-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=600"
+                    alt="Double Room">
+
+                <h3>Double Room</h3>
+
+                <p>Spacious room for two persons.</p>
+
+                <h4>₱4,000 / Month</h4>
+
+                <button onclick="bookRoom('Double Room')">
+                    Inquire Now
+                </button>
+
+            </div>
+
+            <!-- SHARED ROOM -->
+            <div class="room-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600"
+                    alt="Shared Room">
+
+                <h3>Shared Room</h3>
+
+                <p>Affordable shared accommodation.</p>
+
+                <h4>₱1,500 / Month</h4>
+
+                <button onclick="bookRoom('Shared Room')">
+                    Inquire Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <h2>About Boarding House Hub</h2>
+
+        <p>
+            Boarding House Hub helps students and workers
+            find safe, affordable, and comfortable places
+            to stay. Our goal is to make room searching
+            easier and more convenient.
+        </p>
+
+    </section>
+
+    <!-- AMENITIES SECTION -->
+    <section class="amenities" id="amenities">
+
+        <h2>Our Amenities</h2>
+
+        <div class="amenity-container">
+
+            <div>📶 Free Wi-Fi</div>
+
+            <div>🚿 Clean Bathroom</div>
+
+            <div>🛏️ Comfortable Beds</div>
+
+            <div>🔒 Safe Environment</div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Interested in renting a room?
+            Send us a message!
+        </p>
+
+        <form onsubmit="sendMessage(event)">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required>
+
+            <textarea
+                id="message"
+                placeholder="Your Message"
+                required></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Boarding House Hub.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
